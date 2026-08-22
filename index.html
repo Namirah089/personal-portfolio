@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Namirah | Computer Science Portfolio</title>
+  <title>Namirah | Computer Science Student & Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav>
-    <div class="logo">NM</div>
+  <nav id="navbar">
+    <div class="logo">NM.</div>
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
@@ -23,102 +23,129 @@
 
   <header id="about" class="hero">
     <div class="hero-content">
-      <span class="greeting">Hello, I'm</span>
+      <span class="greeting">Assalamu Alaikum 👋 I'm</span>
       <h1>Namirah Manzoor</h1>
       <p class="subtitle">Computer Science Student & Aspiring Web Developer</p>
-      <p class="bio">Building responsive, functional, and aesthetically crafted web applications using modern technologies.</p>
+      <p class="bio">Building responsive, functional, and aesthetically crafted web applications. Currently scaling my technical stack through the Hunarmand Punjab Initiative while targeting study exchange programs for 2027.</p>
       <div class="hero-btns">
-        <a href="#projects" class="btn primary-btn">View My Work</a>
+        <a href="#projects" class="btn primary-btn">Explore Work ↓</a>
         <a href="#contact" class="btn secondary-btn">Get In Touch</a>
       </div>
     </div>
   </header>
 
   <section id="projects" class="section">
-    <h2 class="section-title">Featured Projects</h2>
+    <div class="section-header">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Click filter tags to explore my latest software builds.</p>
+    </div>
+
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="javascript">JavaScript</button>
+      <button class="filter-btn" data-filter="ui">UI/UX</button>
+      <button class="filter-btn" data-filter="productivity">Productivity</button>
+    </div>
     
     <div class="project-grid">
-      <div class="project-card">
+      <div class="project-card" data-category="javascript ui">
         <div class="project-info">
-          <span class="project-tag">JavaScript / DOM / CSS</span>
+          <div class="tag-group">
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">DOM</span>
+            <span class="project-tag">CSS3</span>
+          </div>
           <h3>Interactive Student Dashboard</h3>
-          <p>A central showcase displaying my software engineering projects, live web applications, and technical skill set.</p>
+          <p>A central showcase displaying software engineering projects, live web applications, and interactive tech stacks.</p>
           <div class="project-links">
-            <a href="https://github.com/Namirah089/personal-portfolio" target="_blank" class="link-btn">GitHub Repo</a>
-            <a href="https://personal-portfolio-henna-eight-85.vercel.app" target="_blank" class="link-btn live-btn">Live Demo</a>
+            <a href="https://github.com/Namirah089/personal-portfolio" target="_blank" class="link-btn">GitHub Repo ↗</a>
+            <a href="https://personal-portfolio-henna-eight-85.vercel.app" target="_blank" class="link-btn live-btn">Live Demo ↗</a>
           </div>
         </div>
       </div>
 
-      <div class="project-card">
+      <div class="project-card" data-category="javascript">
         <div class="project-info">
-          <span class="project-tag">JavaScript / UX / Styling</span>
+          <div class="tag-group">
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">UX Design</span>
+            <span class="project-tag">Data Filter</span>
+          </div>
           <h3>Academic Resource Hub</h3>
-          <p>A digital archive featuring real-time manuscript filtering, search capabilities, and resource access.</p>
+          <p>A digital archive featuring real-time manuscript filtering, instant search capabilities, and curated academic resource access.</p>
           <div class="project-links">
-            <a href="https://github.com/Namirah089/student-resource-hub" target="_blank" class="link-btn">GitHub Repo</a>
-            <a href="https://student-resource-hub-snowy.vercel.app" target="_blank" class="link-btn live-btn">Live Demo</a>
+            <a href="https://github.com/Namirah089/student-resource-hub" target="_blank" class="link-btn">GitHub Repo ↗</a>
+            <a href="https://student-resource-hub-snowy.vercel.app" target="_blank" class="link-btn live-btn">Live Demo ↗</a>
           </div>
         </div>
       </div>
 
-      <div class="project-card">
+      <div class="project-card" data-category="javascript productivity ui">
         <div class="project-info">
-          <span class="project-tag">JavaScript / LocalStorage / UI Design</span>
-          <h3>Focus Hub — Academic Productivity Suite</h3>
-          <p>A pastel study dashboard featuring an interactive calendar for exam reminders, Pomodoro timer, live clock, and persistent task management.</p>
+          <div class="tag-group">
+            <span class="project-tag">LocalStorage</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">UI Design</span>
+          </div>
+          <h3>Focus Hub — Productivity Suite</h3>
+          <p>An aesthetic study dashboard featuring an interactive calendar for exam tracking, Pomodoro timer, live clock, and task persistence.</p>
           <div class="project-links">
-            <a href="https://github.com/Namirah089/study-dashboard" target="_blank" class="link-btn">GitHub Repo</a>
-            <a href="https://study-dashboard-evup.vercel.app" target="_blank" class="link-btn live-btn">Live Demo</a>
+            <a href="https://github.com/Namirah089/study-dashboard" target="_blank" class="link-btn">GitHub Repo ↗</a>
+            <a href="https://study-dashboard-evup.vercel.app" target="_blank" class="link-btn live-btn">Live Demo ↗</a>
           </div>
         </div>
       </div>
-
     </div>
   </section>
 
   <section id="skills" class="section alt-bg">
-    <h2 class="section-title">Technical Skills</h2>
+    <div class="section-header">
+      <h2 class="section-title">Technical Capabilities</h2>
+    </div>
     <div class="skills-container">
       <div class="skill-category">
-        <h3>Languages</h3>
+        <h3>Languages & Databases</h3>
         <ul>
-          <li>HTML5 & CSS3</li>
-          <li>JavaScript (ES6+)</li>
-          <li>C++</li>
+          <li class="skill-item">C++ & Java</li>
+          <li class="skill-item">Python</li>
+          <li class="skill-item">HTML5 & CSS3</li>
+          <li class="skill-item">SQL (Database Design & Queries)</li>
         </ul>
       </div>
       <div class="skill-category">
-        <h3>Tools & Platforms</h3>
+        <h3>Tools & Frameworks</h3>
         <ul>
-          <li>Git & GitHub</li>
-          <li>Vercel Deployment</li>
-          <li>VS Code</li>
+          <li class="skill-item">Git & GitHub</li>
+          <li class="skill-item">JavaScript (ES6+)</li>
+          <li class="skill-item">Vercel & VS Code</li>
+          <li class="skill-item">WordPress & MERN (In Progress)</li>
         </ul>
       </div>
       <div class="skill-category">
-        <h3>Core Concepts</h3>
+        <h3>Core CS Concepts</h3>
         <ul>
-          <li>Data Structures & Algorithms</li>
-          <li>Responsive Web Design</li>
-          <li>DOM Manipulation</li>
+          <li class="skill-item">Data Structures & Algorithms</li>
+          <li class="skill-item">Object-Oriented Programming (OOP)</li>
+          <li class="skill-item">Responsive Web Design</li>
+          <li class="skill-item">Relational Database Management</li>
         </ul>
       </div>
     </div>
   </section>
 
   <section id="contact" class="section">
-    <h2 class="section-title">Connect With Me</h2>
     <div class="contact-card">
-      <p>Interested in collaborating or discussing web development opportunities?</p>
+      <span class="contact-badge">Open for Collaborations</span>
+      <h2>Let's build something together.</h2>
+      <p>Whether it's web development projects, open-source work, or academic inquiries—feel free to reach out.</p>
       <div class="contact-links">
-        <a href="https://github.com/Namirah089" target="_blank" class="btn primary-btn">GitHub Profile</a>
+        <a href="https://github.com/Namirah089" target="_blank" class="btn primary-btn">Explore My GitHub</a>
       </div>
     </div>
   </section>
 
   <footer>
-    <p>© 2026 Namirah. Designed & Built with HTML, CSS, and JS.</p>
+    <p>© 2026 Namirah Manzoor. Designed & Built with Warm Nordic Aesthetic.</p>
   </footer>
 
   <script src="script.js"></script>
